@@ -18,7 +18,7 @@
 - 🛡️ Focused on **Identity & Access Management (IAM)**, **Privileged Access Management (PAM)**, and **Security Automation**
 - 🐍 Build Python-based automation pipelines across **Auth0**, **CyberArk**, **Splunk**, and enterprise security platforms
 - 📜 **Microsoft Certified**: Identity and Access Administrator Associate (SC-300)
-- 🎓 **GATE 2025 Qualified** — CS & IT (AIR 7,286 / 170,825)
+  
 
 ---
 
