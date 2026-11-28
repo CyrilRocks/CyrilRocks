@@ -4,7 +4,7 @@
 
 I work on Identity & Access Management (IAM), Privileged Access Management (PAM), and security automation—building Python and AWS serverless workflows around Auth0, CyberArk Privilege Cloud, Splunk, and ServiceNow.
 
-[LinkedIn](https://www.linkedin.com/in/cyrilcyriac2003/) · [Links](https://linktr.ee/Rockcyril19) · [Email](mailto:cyrilcyriac0103@gmail.com)
+[LinkedIn](https://www.linkedin.com/in/cyrilcyriac2003/) 
 
 ---
 
